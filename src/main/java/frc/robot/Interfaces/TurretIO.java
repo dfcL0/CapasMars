@@ -14,7 +14,7 @@ public interface TurretIO extends IO<TurretIO.TurretInputs> {
 }
 
     public void moveWithVoltage(double voltage); //método para mover el turret con un voltaje específico
-    public void setSpeed(double speed); //método para mover el turret con una velocidad específica (DutyCycle)
+    public void setSpeed(double speed); //método para mover el turret con una velocidad específica (DutyCycle)              
     public void moveToAngle(double angle); 
     public void resetEncoder(); //método para reiniciar encoder de turret
 
